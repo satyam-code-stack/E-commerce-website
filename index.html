@@ -1,0 +1,350 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PadhoAurBadho.com - Second Hand Books Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h1><i class="fas fa-book-open"></i> PadhoAurBadho.com</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#books">Books</a></li>
+                <li><a href="#donate">Donate</a></li>
+                <li><a href="#fundraising">Fundraising</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#login" class="btn-login">Login</a></li>
+                <li><a href="#register" class="btn-register">Register</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to PadhoAurBadho.com</h1>
+            <p>Your trusted marketplace for second-hand books. Knowledge for everyone, affordable for all.</p>
+            <div class="hero-buttons">
+                <a href="#books" class="btn-primary">Browse Books</a>
+                <a href="#donate" class="btn-secondary">Donate Books</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Books">
+        </div>
+    </section>
+
+    <!-- Live Ticker -->
+    <div class="ticker-container">
+        <div class="ticker">
+            <div class="ticker-content">
+                <span>🎉 New order placed by Rahul S. for "Computer Science Fundamentals"</span>
+                <span>📚 50 books donated by Priya M. to support education</span>
+                <span>💝 Scholarship fund raised: ₹25,000 for underprivileged students</span>
+                <span>🚚 Order #1234 delivered successfully to Mumbai</span>
+                <span>🌟 100+ students benefited from our book donation program</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Books Section -->
+    <section id="books" class="books-section">
+        <div class="container">
+            <h2>Available Books</h2>
+            <div class="filters">
+                <select id="category-filter">
+                    <option value="">All Categories</option>
+                    <option value="academic">Academic</option>
+                    <option value="fiction">Fiction</option>
+                    <option value="non-fiction">Non-Fiction</option>
+                    <option value="children">Children</option>
+                </select>
+                <select id="price-filter">
+                    <option value="">All Prices</option>
+                    <option value="free">Free</option>
+                    <option value="paid">Paid</option>
+                </select>
+                <input type="text" id="search-books" placeholder="Search books...">
+            </div>
+            <div class="books-grid" id="books-grid">
+                <!-- Books will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Donate Section -->
+    <section id="donate" class="donate-section">
+        <div class="container">
+            <h2>Donate Books</h2>
+            <p>Help spread knowledge by donating your books. Every book counts!</p>
+            <div class="donate-options">
+                <div class="donate-card">
+                    <i class="fas fa-book"></i>
+                    <h3>Donate Books</h3>
+                    <p>Share your books with students who need them</p>
+                    <button class="btn-primary" onclick="openDonateModal()">Donate Now</button>
+                </div>
+                <div class="donate-card">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Fund Scholarships</h3>
+                    <p>Support education for underprivileged students</p>
+                    <button class="btn-secondary" onclick="openScholarshipModal()">Support</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fundraising Section -->
+    <section id="fundraising" class="fundraising-section">
+        <div class="container">
+            <h2>Fundraising Campaigns</h2>
+            <div class="campaigns-grid">
+                <div class="campaign-card">
+                    <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Education Fund">
+                    <div class="campaign-content">
+                        <h3>Education for All</h3>
+                        <p>Help us provide books and education to underprivileged students</p>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 75%"></div>
+                        </div>
+                        <p class="progress-text">₹100,000 goal</p>
+                        <button class="btn-primary">Donate Now</button>
+                    </div>
+                </div>
+                <div class="campaign-card">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Library Fund">
+                    <div class="campaign-content">
+                        <h3>Community Library</h3>
+                        <p>Building a community library in rural areas</p>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 45%"></div>
+                        </div>
+                        <p class="progress-text">₹200,000 goal</p>
+                        <button class="btn-primary">Donate Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <p>Have questions? Need support? We're here to help!</p>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>kumarsatyam64561@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+91 98765 43210</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Mumbai, Maharashtra, India</span>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>PadhoAurBadho.com</h3>
+                    <p>Empowering education through second-hand books and community support.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#books">Books</a></li>
+                        <li><a href="#donate">Donate</a></li>
+                        <li><a href="#fundraising">Fundraising</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: kumarsatyam64561@gmail.com</p>
+                    <p>Phone: +91 98765 43210</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 PadhoAurBadho.com. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div id="donate-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Donate Books</h2>
+            <form id="donate-form">
+                <div class="form-group">
+                    <label>Book Title</label>
+                    <input type="text" name="bookTitle" required>
+                </div>
+                <div class="form-group">
+                    <label>Author</label>
+                    <input type="text" name="author" required>
+                </div>
+                <div class="form-group">
+                    <label>Category</label>
+                    <select name="category" required>
+                        <option value="">Select Category</option>
+                        <option value="academic">Academic</option>
+                        <option value="fiction">Fiction</option>
+                        <option value="non-fiction">Non-Fiction</option>
+                        <option value="children">Children</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Book Condition</label>
+                    <select name="condition" required>
+                        <option value="">Select Condition</option>
+                        <option value="excellent">Excellent</option>
+                        <option value="good">Good</option>
+                        <option value="fair">Fair</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Book Images</label>
+                    <input type="file" name="bookImages" multiple accept="image/*">
+                </div>
+                <div class="form-group">
+                    <label>Donation Type</label>
+                    <select name="donationType" required>
+                        <option value="">Select Type</option>
+                        <option value="free">Free Donation</option>
+                        <option value="scholarship">Fund Scholarships</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Additional Notes</label>
+                    <textarea name="notes" rows="3"></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Submit Donation</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="scholarship-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Fund Scholarships</h2>
+            <form id="scholarship-form">
+                <div class="form-group">
+                    <label>Amount to Donate</label>
+                    <input type="number" name="amount" min="100" step="100" required>
+                </div>
+                <div class="form-group">
+                    <label>Message (Optional)</label>
+                    <textarea name="message" rows="3" placeholder="Leave a message for the students..."></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Donate for Scholarships</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Login</h2>
+            <form id="login-form">
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" name="password" required>
+                </div>
+                <button type="submit" class="btn-primary">Login</button>
+                <p>Don't have an account? <a href="#" onclick="openRegisterModal()">Register here</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div id="register-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Register</h2>
+            <form id="register-form">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" name="fullName" required>
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label>Phone</label>
+                    <input type="tel" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" name="password" required>
+                </div>
+                <div class="form-group">
+                    <label>Confirm Password</label>
+                    <input type="password" name="confirmPassword" required>
+                </div>
+                <button type="submit" class="btn-primary">Register</button>
+                <p>Already have an account? <a href="#" onclick="openLoginModal()">Login here</a></p>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html> 
